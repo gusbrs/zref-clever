@@ -12042,6 +12042,238 @@ type = solution ,
 %    \end{macrocode}
 %
 %
+%
+% \subsection{Catalan}
+%
+% Catalan language file has been initially contributed by \contributor{\username{socunanenat}} (\githubPR{67}).
+%
+%    \begin{macrocode}
+%<*package>
+\zcDeclareLanguage [ gender = { f , m } ] { catalan }
+%</package>
+%    \end{macrocode}
+%
+%    \begin{macrocode}
+%<*lang-catalan>
+%    \end{macrocode}
+%
+%    \begin{macrocode}
+namesep  = {\nobreakspace} ,
+pairsep  = {~i\nobreakspace} ,
+listsep  = {,~} ,
+lastsep  = {~i\nobreakspace} ,
+tpairsep = {~i\nobreakspace} ,
+tlistsep = {,~} ,
+tlastsep = {~i\nobreakspace} ,
+notesep  = {~} ,
+rangesep = {~a\nobreakspace} ,
+
+type = book ,
+  gender = m ,
+  Name-sg =  Llibre ,
+  name-sg =  llibre ,
+  Name-pl =  Llibres ,
+  name-pl =  llibres ,
+
+type = part ,
+  gender = f ,
+  Name-sg = Part ,
+  name-sg = part ,
+  Name-pl = Parts ,
+  name-pl = parts ,
+
+type = chapter ,
+  gender = m ,
+  Name-sg = Capítol ,
+  name-sg = capítol ,
+  Name-pl = Capítols ,
+  name-pl = capítols ,
+
+type = section ,
+  gender = f ,
+  Name-sg = Secció ,
+  name-sg = secció ,
+  Name-pl = Seccions ,
+  name-pl = seccions ,
+
+type = paragraph ,
+  gender = m ,
+  Name-sg = Paràgraf ,
+  name-sg = paràgraf ,
+  Name-pl = Paràgrafs ,
+  name-pl = paràgrafs ,
+
+type = appendix ,
+  gender = m ,
+  Name-sg = Apèndix ,
+  name-sg = apèndix ,
+  Name-pl = Apèndixs ,
+  name-pl = apèndixs ,
+
+type = page ,
+  gender = f ,
+  Name-sg = Pàgina ,
+  name-sg = pàgina ,
+  Name-pl = Pàgines ,
+  name-pl = pàgines ,
+  rangesep = {\textendash} ,
+  rangetopair = false ,
+
+type = line ,
+  gender = f ,
+  Name-sg = Línia ,
+  name-sg = línia ,
+  Name-pl = Línies ,
+  name-pl = línies ,
+
+type = figure ,
+  gender = m ,
+  Name-sg = Gràfic ,
+  name-sg = gràfic ,
+  Name-pl = Gràfics ,
+  name-pl = gràfics ,
+
+type = table ,
+  gender = f ,
+  Name-sg = Taula ,
+  name-sg = taula ,
+  Name-pl = Taules ,
+  name-pl = taules ,
+
+type = item ,
+  gender = m ,
+  Name-sg = Punt ,
+  name-sg = punt ,
+  Name-pl = Punts ,
+  name-pl = punts ,
+
+type = footnote ,
+  gender = f ,
+  Name-sg = Nota ,
+  name-sg = nota ,
+  Name-pl = Notes ,
+  name-pl = notes ,
+
+type = endnote ,
+  gender = f ,
+  Name-sg = Nota ,
+  name-sg = nota ,
+  Name-pl = Notes ,
+  name-pl = notes ,
+
+type = note ,
+  gender = f ,
+  Name-sg = Nota ,
+  name-sg = nota ,
+  Name-pl = Notes ,
+  name-pl = notes ,
+
+type = equation ,
+  gender = f ,
+  Name-sg = Equació ,
+  name-sg = equació ,
+  Name-pl = Equacions ,
+  name-pl = equacions ,
+  refbounds-first-sg = {,(,),} ,
+  refbounds = {(,,,)} ,
+
+type = theorem ,
+  gender = m ,
+  Name-sg = Teorema ,
+  name-sg = teorema ,
+  Name-pl = Teoremes ,
+  name-pl = teoremes ,
+
+type = lemma ,
+  gender = m ,
+  Name-sg = Lema ,
+  name-sg = lema ,
+  Name-pl = Lemes ,
+  name-pl = lemes ,
+
+type = corollary ,
+  gender = m ,
+  Name-sg = Coro\lgem ari ,
+  name-sg = coro\lgem ari ,
+  Name-pl = Coro\lgem aris ,
+  name-pl = coro\lgem aris ,
+
+type = proposition ,
+  gender = f ,
+  Name-sg = Proposició ,
+  name-sg = proposició ,
+  Name-pl = Proposicions ,
+  name-pl = proposicions ,
+
+type = definition ,
+  gender = f ,
+  Name-sg = Definició ,
+  name-sg = definició ,
+  Name-pl = Definicions ,
+  name-pl = definicions ,
+
+type = proof ,
+  gender = f ,
+  Name-sg = Demostració ,
+  name-sg = demostració ,
+  Name-pl = Demostracions ,
+  name-pl = demostracions ,
+
+type = result ,
+  gender = m ,
+  Name-sg = Resultat ,
+  name-sg = resultat ,
+  Name-pl = Resultats ,
+  name-pl = resultats ,
+
+type = remark ,
+  gender = f ,
+  Name-sg = Observació ,
+  name-sg = observació ,
+  Name-pl = Observacions ,
+  name-pl = observacions ,
+
+type = example ,
+  gender = m ,
+  Name-sg = Exemple ,
+  name-sg = exemple ,
+  Name-pl = Exemples ,
+  name-pl = exemples ,
+
+type = algorithm ,
+  gender = m ,
+  Name-sg = Algorisme ,
+  name-sg = algorisme ,
+  Name-pl = Algorismes ,
+  name-pl = algorismes ,
+
+type = listing ,
+  gender = m ,
+  Name-sg = Llistat ,
+  name-sg = llistat ,
+  Name-pl = Llistats ,
+  name-pl = llistats ,
+
+type = exercise ,
+  gender = m ,
+  Name-sg = Exercici ,
+  name-sg = exercici ,
+  Name-pl = Exercicis ,
+  name-pl = exercicis ,
+
+type = solution ,
+  gender = f ,
+  Name-sg = Solució ,
+  name-sg = solució ,
+  Name-pl = Solucions ,
+  name-pl = solucions ,
+%    \end{macrocode}
+%
+%    \begin{macrocode}
+%</lang-catalan>
+%    \end{macrocode}
+%
+%
 % \PrintIndex
 %
 % \endinput

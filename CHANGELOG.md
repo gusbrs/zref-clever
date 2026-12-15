@@ -2,6 +2,9 @@
 
 ## [Unreleased](https://github.com/gusbrs/zref-clever/compare/v0.5.1...HEAD)
 
+### Added
+- Catalan localization (see PR [#67](https://github.com/gusbrs/zref-clever/pull/67)).
+
 ## [v0.5.1](https://github.com/gusbrs/zref-clever/compare/v0.5.0...v0.5.1) (2024-11-28)
 
 ### Fixed
